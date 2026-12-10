@@ -5,7 +5,7 @@ export const PROFILE = {
   location: 'Ahmedabad, Gujarat, India',
   role: 'Computer Science Engineering Student | Aspiring Software Developer',
   tagline:
-    'Building full-stack web applications and AI-integrated software with React, Node.js, Supabase, and the Google Gemini API.',
+    'Computer Science Engineering student building responsive web applications and AI-integrated tools with React.js, TypeScript, Node.js, Express.js, and PostgreSQL/Supabase.',
   resumeUrl: '/resume.pdf',
   githubUrl: 'https://github.com/Ayush-Patel24',
   linkedinUrl: 'https://linkedin.com/in/ayush-patel-893578378',
@@ -27,7 +27,7 @@ export const NAV_ITEMS = [
 export const ABOUT = {
   eyebrow: '01 / About',
   title: 'Background',
-  bio: "I'm a B.Tech Computer Science Engineering student at Silver Oak University, focused on web development and AI-integrated applications. I built a full-stack resume builder and analyzer using React, Node.js, Supabase and the Google Gemini API, as well as a privacy-first client-side PDF workspace, and have trained in Java full-stack development. I'm looking for a software development opportunity to gain practical industry experience.",
+  bio: "I'm a Computer Science Engineering student at Silver Oak University (7.9 CGPA, 7th semester, expected 2027), with hands-on experience building responsive web applications and AI-integrated tools. I focus on clean UI engineering, client-side performance, and practical full-stack delivery, and I'm seeking a software development or web engineering internship.",
   interests: ['Web Development', 'Software Engineering', 'AI Integration'],
 };
 
@@ -37,23 +37,19 @@ export const SKILLS = {
   categories: [
     {
       name: 'Languages',
-      items: ['JavaScript', 'TypeScript', 'Java (Basic)', 'C', 'C++', 'SQL'],
+      items: ['JavaScript (ES6+)', 'TypeScript', 'C', 'C++', 'Java (Basic)', 'SQL'],
     },
     {
       name: 'Frontend',
-      items: ['React.js', 'Vite', 'Tailwind CSS', 'React Router', 'HTML5', 'CSS3'],
+      items: ['React.js', 'HTML5', 'CSS3', 'Tailwind CSS', 'Vite', 'React Router'],
     },
     {
       name: 'Backend',
-      items: ['Node.js', 'Express.js'],
+      items: ['Node.js', 'Express.js', 'REST APIs', 'Google Gemini API', 'Prompt Engineering'],
     },
     {
       name: 'Database & Auth',
-      items: ['Supabase', 'PostgreSQL'],
-    },
-    {
-      name: 'AI Integration',
-      items: ['Google Gemini API', 'Prompt Engineering'],
+      items: ['Supabase', 'PostgreSQL', 'SQL', 'IndexedDB'],
     },
     {
       name: 'Tools & Deployment',
@@ -115,7 +111,7 @@ export const PROJECTS = {
     },
     {
       id: 'careerkit',
-      title: 'AI-Powered Resume Builder & Analyzer',
+      title: 'CareerKIT – AI-Powered Resume Builder & Analyzer',
       summary:
         'Full-stack web application to build professional resumes and analyse existing ones',
       liveUrl: 'https://career-kit-git-main-careerkit1.vercel.app',
@@ -170,7 +166,7 @@ export const TIMELINE = {
     {
       kind: 'Education',
       period: 'Expected graduation 2027',
-      title: 'B.Tech, Computer Science Engineering',
+      title: 'Bachelor of Technology (B.Tech) – Computer Science Engineering',
       org: 'Silver Oak University',
       meta: '7th Semester | CGPA 7.9',
       description:
@@ -178,20 +174,35 @@ export const TIMELINE = {
     },
     {
       kind: 'Training',
-      period: '2026',
+      period: 'Jul 2026',
       title: 'Java Full Stack Development Training',
       org: 'TOPS Technologies',
-      meta: 'Training Program',
-      description: 'Java programming and full-stack development fundamentals.',
+      meta: 'Java Full Stack Developer Training',
+      description: 'Completed training covering Java programming and full-stack development concepts.',
     },
     {
-      kind: 'Internship',
-      period: '3 months',
-      title: 'Online Internship',
+      kind: 'Certification',
+      period: 'Jul 2026',
+      title: 'Full-Stack Developer Certification',
+      org: 'NSDC (Skill India) & TOPS Technologies',
+      meta: 'Grade A',
+      description: 'Completed the NSDC-certified Full-Stack Developer course with Grade A through TOPS Technologies.',
+    },
+    {
+      kind: 'Training',
+      period: 'Dec 2025',
+      title: 'Web Development Fundamentals',
       org: 'IBM SkillsBuild',
-      meta: 'Remote',
-      description:
-        'Completed a 3-month remote online internship through IBM SkillsBuild.',
+      meta: 'Training',
+      description: 'Completed foundational training in core web development concepts and practices.',
+    },
+    {
+      kind: 'Certification',
+      period: 'Jul 2025',
+      title: 'Job Application Essentials',
+      org: 'IBM SkillsBuild',
+      meta: 'Certification',
+      description: 'Completed certification covering professional job application and career readiness essentials.',
     },
   ],
 };
