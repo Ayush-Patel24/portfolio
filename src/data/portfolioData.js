@@ -3,9 +3,9 @@ export const PROFILE = {
   name: 'Ayush Patel',
   fullName: 'Ayush Janakbhai Patel',
   location: 'Ahmedabad, Gujarat, India',
-  role: 'Computer Science Engineering Student | Aspiring Software Developer',
+  role: 'Frontend / Full-Stack Developer (React · JavaScript · HTML/CSS) — B.Tech CSE 2027',
   tagline:
-    'Computer Science Engineering student building responsive web applications and AI-integrated tools with React.js, TypeScript, Node.js, Express.js, and PostgreSQL/Supabase.',
+    'Final-year Computer Science Engineering student building responsive web applications and AI-integrated tools with React.js, JavaScript, TypeScript, Node.js, Express.js, and PostgreSQL/Supabase.',
   resumeUrl: '/resume.pdf',
   githubUrl: 'https://github.com/Ayush-Patel24',
   linkedinUrl: 'https://linkedin.com/in/ayush-patel-893578378',
@@ -27,7 +27,7 @@ export const NAV_ITEMS = [
 export const ABOUT = {
   eyebrow: '01 / About',
   title: 'Background',
-  bio: "I'm a Computer Science Engineering student at Silver Oak University (7.9 CGPA, 7th semester, expected 2027), with hands-on experience building responsive web applications and AI-integrated tools. I focus on clean UI engineering, client-side performance, and practical full-stack delivery, and I'm seeking a software development or web engineering internship.",
+  bio: "I'm a final-year Computer Science Engineering student at Silver Oak University (7.9 CGPA, 7th semester, expected 2027), with hands-on experience building responsive web applications and AI-integrated tools. I focus on clean UI engineering, client-side performance, and practical full-stack delivery. Open to internships — available from January 2027 (remote or relocation).",
   interests: ['Web Development', 'Software Engineering', 'AI Integration'],
 };
 
@@ -114,7 +114,7 @@ export const PROJECTS = {
       title: 'CareerKIT – AI-Powered Resume Builder & Analyzer',
       summary:
         'Full-stack web application to build professional resumes and analyse existing ones',
-      liveUrl: 'https://career-kit-git-main-careerkit1.vercel.app',
+      liveUrl: 'https://career-kit-theta.vercel.app/',
       githubUrl: 'https://github.com/Ayush-Patel24/CareerKIT',
       capabilities: [
         'Full-stack web app to build professional resumes and analyse existing ones',
@@ -211,5 +211,5 @@ export const CONTACT = {
   eyebrow: '05 / Contact',
   title: 'Get in Touch',
   description:
-    "I'm currently looking for software development roles and internships. Feel free to reach out via email or connect on GitHub and LinkedIn.",
+    "I'm currently looking for frontend internship opportunities — available from January 2027. Feel free to reach out via email or connect on GitHub and LinkedIn.",
 };
